@@ -120,7 +120,7 @@ else:
 
 ## OUTPUT
 
-<img width="543" height="810" alt="Screenshot 2026-12-02 175153" src="https://github.com/user-attachments/assets/6bb45108-b1b0-4c2f-a8ea-2ff8cd6ac612" />
+ <img width="543" height="810" alt="Screenshot 2026-12-02 175153" src="https://github.com/user-attachments/assets/6bb45108-b1b0-4c2f-a8ea-2ff8cd6ac612" />
 
 ## RESULT
 
